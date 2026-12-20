@@ -171,7 +171,7 @@ class HomeScreen extends StatelessWidget {
           Icon(
             icon,
             size: 30,
-            color: Colors.purpleAccent,
+            color: Colors.cyanAccent,
           ),
           const SizedBox(width: 16),
           Expanded(
