@@ -53,7 +53,7 @@ class HomeScreen extends StatelessWidget {
                   child: Icon(
                     Icons.smart_toy_rounded,
                     size: 85,
-                    color: Colors.purpleAccent,
+                    color: Colors.cyanAccent,
                   ),
                 ),
 
